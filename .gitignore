@@ -1,0 +1,14 @@
+.idea/
+.junie/
+.env*
+*.log
+.DS_Store
+*.zst
+*.csv
+*.sqlite*
+*.parquet
+*.duckdb
+*.jsonl
+__pycache__/
+dist/
+node_modules/

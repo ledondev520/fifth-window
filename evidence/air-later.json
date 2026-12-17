@@ -1,0 +1,8 @@
+{
+  "source": "air limit --json",
+  "checked_utc_minute": "2026-12-17T16:00Z",
+  "used_dollars": "0.25",
+  "max_dollars": "35.00",
+  "tariff_quota": {"current":"0.25","maximum":"35.00","available":"34.75"},
+  "top_up_quota": {"current":"0.00","maximum":"0.00","available":"0.00"}
+}
